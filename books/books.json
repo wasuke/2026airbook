@@ -1,0 +1,16 @@
+{
+  "books": [
+    {
+      "id": "airbook-demo",
+      "title": "AirBook 動作確認用サンプル",
+      "file": "books/airbook-demo.pdf",
+      "settings": {
+        "binding": "ltr",
+        "layout": "spread",
+        "cover": true,
+        "reverse": false,
+        "page": 2
+      }
+    }
+  ]
+}
