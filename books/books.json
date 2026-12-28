@@ -1,3 +1,4 @@
+
 {
   "books": [
     {
@@ -10,6 +11,18 @@
         "cover": true,
         "reverse": false,
         "page": 2
+      }
+    },
+    {
+      "id": "novel-demo",
+      "title": "AirBook 新刊小説デモ",
+      "file": "books/AirBook_demo_with_novel.pdf",
+      "settings": {
+        "binding": "rtl",
+        "layout": "spread",
+        "cover": false,
+        "reverse": false,
+        "page": 1
       }
     }
   ]
